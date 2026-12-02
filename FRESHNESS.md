@@ -6,7 +6,7 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Khanty-Mansi Autonomous Okrug (Yugra): Official Internet Portal of Legal Information (region86) · `russia/khanty-mansi/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-01 05:36 UTC**.
+- The official source last read and every act held here checked against it: **2026-12-02 05:34 UTC**.
 - Acts held here: 1 470; current at the source: 1 470; changed at the source since the version held here: 0; no longer at the source: 0.
 - Not published: 0 (—); with no reason: 0.
 
