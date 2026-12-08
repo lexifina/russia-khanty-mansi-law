@@ -4,18 +4,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Khanty-Mansi Autonomous Okrug (Yugra) only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-07 05:39 UTC, Khanty-Mansi Autonomous Okrug (Yugra): Official Internet Portal of Legal Information (region86): 11 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-08 05:38 UTC, Khanty-Mansi Autonomous Okrug (Yugra): Official Internet Portal of Legal Information (region86): 11 addresses read; 28 added, 0 changed, 0 removed; changes found; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Khanty-Mansi Autonomous Okrug (Yugra): Official Internet Portal of Legal Information (region86)](http://publication.pravo.gov.ru/documents/block/region86) | `zakony-<year>/` | daily | 2026-12-07 05:39 UTC | no change | watched |
+| [Khanty-Mansi Autonomous Okrug (Yugra): Official Internet Portal of Legal Information (region86)](http://publication.pravo.gov.ru/documents/block/region86) | `zakony-<year>/` | daily | 2026-12-08 05:38 UTC | changes found | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-08 05:37](checks/2026-12.md#ru-pravo-khanty-mansi-20261208t053755z) | pravo-khanty-mansi | 11 | 28 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-khanty-mansi-law/compare/42132a03c61c...aa6106f9f09c) |
 | [2026-12-07 05:38](checks/2026-12.md#ru-pravo-khanty-mansi-20261207t053829z) | pravo-khanty-mansi | 11 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-06 05:42](checks/2026-12.md#ru-pravo-khanty-mansi-20261206t054206z) | pravo-khanty-mansi | 11 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-05 05:44](checks/2026-12.md#ru-pravo-khanty-mansi-20261205t054440z) | pravo-khanty-mansi | 11 | 0 | 0 | 0 | 0 (0) | no change | — |

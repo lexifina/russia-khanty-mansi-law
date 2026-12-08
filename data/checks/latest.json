@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T06:17:52Z",
+ "generated": "2026-12-08T06:18:17Z",
  "latest": {
   "pravo-khanty-mansi|russia/khanty-mansi/acts": {
    "attempt": 1,
@@ -12,26 +12,59 @@
     "sampled": 2
    },
    "census": {
-    "checked": 1470,
+    "checked": 1498,
     "current": 1470,
     "gone": 0,
     "held": 1470,
     "newest_in_repo": "2026-11-25",
-    "pending": 0,
+    "pending": 28,
     "repo": 1470,
-    "source_in_scope": 1470
+    "source_in_scope": 1498
    },
-   "check_id": "ru-pravo-khanty-mansi-20261207T053829Z",
-   "commits": null,
+   "check_id": "ru-pravo-khanty-mansi-20261208T053755Z",
+   "commits": {
+    "count": 2,
+    "from": "42132a03c61c15c0cc498ee6468c0420a6a5d207",
+    "to": "aa6106f9f09c116bf1e2e1cafc18671449e970aa"
+   },
    "corpus": "russia/khanty-mansi/acts",
    "error": null,
-   "finished": "2026-12-07T05:39:10Z",
+   "finished": "2026-12-08T05:38:50Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region86: 1470 law-type documents listed (every page read); 1470 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "no-change",
+   "note": "publication.pravo.gov.ru, block region86: 1498 law-type documents listed (every page read); 1470 held here; 28 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "changed",
    "published": {
-    "added": [],
+    "added": [
+     "8600202612070068",
+     "8600202612070069",
+     "8600202612070070",
+     "8600202612070071",
+     "8600202612070072",
+     "8600202612070073",
+     "8600202612070074",
+     "8600202612070075",
+     "8600202612070076",
+     "8600202612070077",
+     "8600202612070078",
+     "8600202612070079",
+     "8600202612070080",
+     "8600202612070081",
+     "8600202612070082",
+     "8600202612070083",
+     "8600202612070084",
+     "8600202612070085",
+     "8600202612070086",
+     "8600202612070087",
+     "8600202612070088",
+     "8600202612070089",
+     "8600202612070090",
+     "8600202612070091",
+     "8600202612070092",
+     "8600202612070093",
+     "8600202612070094",
+     "8600202612070095"
+    ],
     "changed": [],
     "removed": []
    },
@@ -39,16 +72,55 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [],
+    "added": [
+     "8600202612070068",
+     "8600202612070069",
+     "8600202612070070",
+     "8600202612070071",
+     "8600202612070072",
+     "8600202612070073",
+     "8600202612070074",
+     "8600202612070075",
+     "8600202612070076",
+     "8600202612070077",
+     "8600202612070078",
+     "8600202612070079",
+     "8600202612070080",
+     "8600202612070081",
+     "8600202612070082",
+     "8600202612070083",
+     "8600202612070084",
+     "8600202612070085",
+     "8600202612070086",
+     "8600202612070087",
+     "8600202612070088",
+     "8600202612070089",
+     "8600202612070090",
+     "8600202612070091",
+     "8600202612070092",
+     "8600202612070093",
+     "8600202612070094",
+     "8600202612070095"
+    ],
     "changed": [],
     "removed": []
    },
-   "snapshot": "1470 law-type documents in block region86; newest published 2026-11-25",
+   "snapshot": "1498 law-type documents in block region86; newest published 2026-12-07",
    "source": "pravo-khanty-mansi",
-   "started": "2026-12-07T05:38:29Z",
+   "started": "2026-12-08T05:37:55Z",
    "unexplained": 0,
    "update": {
-    "parts": []
+    "append": {
+     "commits": 1,
+     "corrections": null,
+     "extended_acts": [
+      "zakony-2026"
+     ],
+     "new_acts": []
+    },
+    "parts": [
+     "95-watch-20261208-001.json"
+    ]
    },
    "verify": {
     "cycle_days": 1,
@@ -57,7 +129,7 @@
     "method": "the portal's whole listing for the subject (read this check, every page) parsed by the builder (ru_catalogue.parse) and compared, publication day by publication day, with the corpus this repository is built from; each year's newest state rendered by the builder (gitlaw_common) against the files at the tip of main",
     "ok": true,
     "swept": 13,
-    "versions_checked": 237,
+    "versions_checked": 238,
     "versions_differ": 0
    }
   }
