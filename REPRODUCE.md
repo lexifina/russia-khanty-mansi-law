@@ -1,6 +1,6 @@
 # How this repository was made (Khanty-Mansi Autonomous Okrug (Yugra))
 
-This file is written by the build on 2026-11-26, the day the source data was retrieved.
+This file is written by the build on 2026-12-08, the day the source data was retrieved.
 
 ## Sources
 
@@ -38,23 +38,23 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 | `zakony-2023` | Khanty-Mansi Autonomous Okrug (Yugra): catalogue of the laws published in 2023 (facts only, no law text) | 18 | 2023-02-20 to 2023-12-27 |
 | `zakony-2024` | Khanty-Mansi Autonomous Okrug (Yugra): catalogue of the laws published in 2024 (facts only, no law text) | 19 | 2024-02-05 to 2024-12-26 |
 | `zakony-2025` | Khanty-Mansi Autonomous Okrug (Yugra): catalogue of the laws published in 2025 (facts only, no law text) | 18 | 2025-02-28 to 2025-12-25 |
-| `zakony-2026` | Khanty-Mansi Autonomous Okrug (Yugra): catalogue of the laws published in 2026 (facts only, no law text) | 13 | 2026-02-27 to 2026-11-25 |
+| `zakony-2026` | Khanty-Mansi Autonomous Okrug (Yugra): catalogue of the laws published in 2026 (facts only, no law text) | 14 | 2026-02-27 to 2026-12-07 |
 
-The build made 237 commits:
+The build made 238 commits:
 
 | Commits | Kind |
 | ---: | --- |
 | 13 | baseline texts where the record starts |
-| 224 | named laws, court decisions and treaties |
+| 225 | named laws, court decisions and treaties |
 | 0 | changes no amendment note explains, credited to the publisher |
 | 0 | corrections to the existing record |
 | 0 | printing or layout changes |
 
 Other counts:
-- 0 commits on the branch `future`: laws not yet in force on 2026-11-26.
+- 0 commits on the branch `future`: laws not yet in force on 2026-12-08.
 - 0 commits dated 1 January 1970: in force before 1970, with the real day in their `In-force` trailer.
-- 224 laws in the record.
-- 461 tags.
+- 225 laws in the record.
+- 463 tags.
 
 ## Dates
 
@@ -66,7 +66,7 @@ When a law gives no date of its own, the default rule applies: Catalogue entries
 
 `tools/build.py` turns the corpus into this history in one pass: one commit per law, on the day it took effect. The same corpus always gives the same commit hashes. `tools/check_repo.py` reads every version back from git and compares it with the corpus. `tools/on.py` shows the law as it stood on any date. The corpus format is described in `tools/SCHEMA.md`.
 
-- Corpus: sha256 `38317b43105cc03250e446c08cd03a01f82edbb80cd6f3648c8316399d359be9` (1559647 bytes).
+- Corpus: sha256 `5a622751f0fa3f245722331e57b4ac3f22070382b0b30ff4244706087d85a0a5` (1663603 bytes).
 - Builder blob hashes (`git hash-object`): `build.py` `3ed15ed797641367480d7d9c7e1a7c0b0f34d538`, `check.py` `e340718c28cd5b0edbe37bdeab1aac31427ada66`, `on.py` `467264bb286660494d9b93836dbef5109b4fa759`.
 - Python 3.14.0; git version 2.52.0.windows.1.
 
