@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-15T15:08:40Z",
+ "generated": "2026-12-16T15:08:43Z",
  "latest": {
   "pravo-khanty-mansi|russia/khanty-mansi/acts": {
-   "attempt": 8,
+   "attempt": 9,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-khanty-mansi-20261215T150453Z",
+   "check_id": "ru-pravo-khanty-mansi-20261216T150449Z",
    "commits": null,
    "corpus": "russia/khanty-mansi/acts",
    "error": "RuntimeError: russia-khanty-mansi-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-15T15:04:54Z",
+   "finished": "2026-12-16T15:04:51Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-khanty-mansi",
-   "started": "2026-12-15T15:04:53Z",
+   "started": "2026-12-16T15:04:49Z",
    "unexplained": 0,
    "verify": null
   }
